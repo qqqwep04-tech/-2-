@@ -1,0 +1,11 @@
+﻿D:\vs2022\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(524,5): warning MSB8004: Output 目录未以斜杠结尾。  此生成实例将添加斜杠，因为必须有这个斜杠才能正确计算 Output 目录。
+  dotMove.cpp
+D:\NX launch\ugopen\NXOpen\NXException.hxx(28,53): warning C4275: 非 dll 接口 class“std::exception”用作 dll 接口 class“NXOpen::NXException”的基
+  (编译源文件“dotMove.cpp”)
+      D:\vs2022\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h(49,35):
+      参见“std::exception”的声明
+      D:\NX launch\ugopen\NXOpen\NXException.hxx(28,27):
+      参见“NXOpen::NXException”的声明
+  
+D:\A NX FILE\_Sourse\dotMove\dotMove\dotMove.cpp(24,22): warning C4101: “ex”: 未引用的局部变量
+  dotMove.vcxproj -> D:\A NX FILE\Application\dotMove.dll

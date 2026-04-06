@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\A NX FILE\\_Sourse\\dotMove\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F59D53AC-733C-763C-16BE-9FE4A7069859}|dotMove\\dotMove.vcxproj|D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F59D53AC-733C-763C-16BE-9FE4A7069859}|dotMove\\dotMove.vcxproj|solutionrelative:dotMove\\dotMove.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F59D53AC-733C-763C-16BE-9FE4A7069859}|dotMove\\dotMove.vcxproj|D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F59D53AC-733C-763C-16BE-9FE4A7069859}|dotMove\\dotMove.vcxproj|solutionrelative:dotMove\\dotMove.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dotMove.hpp",
+              "DocumentMoniker": "D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.hpp",
+              "RelativeDocumentMoniker": "dotMove\\dotMove.hpp",
+              "ToolTip": "D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.hpp",
+              "RelativeToolTip": "dotMove\\dotMove.hpp",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-04-05T23:26:56.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dotMove.cpp",
+              "DocumentMoniker": "D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.cpp",
+              "RelativeDocumentMoniker": "dotMove\\dotMove.cpp",
+              "ToolTip": "D:\\A NX FILE\\_Sourse\\dotMove\\dotMove\\dotMove.cpp*",
+              "RelativeToolTip": "dotMove\\dotMove.cpp*",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAJMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-05T23:26:49.849Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
